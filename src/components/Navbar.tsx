@@ -40,7 +40,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <a href="#" className="flex items-center gap-2">
           <img src={logo} alt="RadarDefense logo" className="h-8 w-8" />
-          <span className="text-foreground font-medium tracking-tight text-lg">RadarDefense</span>
+          <span className="text-foreground font-medium tracking-tight text-lg">SentinelRadar</span>
         </a>
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (

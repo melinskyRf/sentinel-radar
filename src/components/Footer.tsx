@@ -23,7 +23,7 @@ const Footer = () => (
           ))}
         </div>
         <span className="text-xs text-muted-foreground">
-          © {new Date().getFullYear()} RadarDefense. All rights reserved.
+          © {new Date().getFullYear()} SentinelRadar. All rights reserved.
         </span>
       </motion.div>
     </div>
