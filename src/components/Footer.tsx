@@ -10,7 +10,7 @@ const Footer = () => (
         transition={{ duration: 0.6 }}
         className="flex flex-col md:flex-row items-center justify-between gap-6"
       >
-        <span className="text-foreground font-medium tracking-tight text-lg">RadarDefense</span>
+        <span className="text-foreground font-medium tracking-tight text-lg">SentinelRadar</span>
         <div className="flex items-center gap-8">
           {["Systems", "Technology", "About", "Contact"].map((link) => (
             <a
