@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 4%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 55%;
+
+    --accent: 0 0% 14%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 16%;
+    --input: 0 0% 16%;
+    --ring: 0 0% 100%;
+
+    --radius: 0.5rem;
+
+    --glass: 0 0% 100% / 0.06;
+    --glass-border: 0 0% 100% / 0.1;
+    --gradient-accent: linear-gradient(135deg, hsl(0 0% 60%), hsl(0 0% 100%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    background: hsl(var(--glass));
+    border: 1px solid hsl(var(--glass-border));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .nav-glass {
+    background: hsl(0 0% 0% / 0.7);
+    border-bottom: 1px solid hsl(var(--glass-border));
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .gradient-border-active {
+    position: relative;
+    background: linear-gradient(135deg, hsl(0 0% 40%), hsl(0 0% 80%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .btn-gradient {
+    background: linear-gradient(135deg, hsl(0 0% 85%), hsl(0 0% 100%));
+    color: hsl(0 0% 0%);
+    font-weight: 500;
+  }
+
+  .btn-outline-hero {
+    background: hsl(0 0% 0%);
+    border: 1px solid hsl(0 0% 100%);
+    color: hsl(0 0% 100%);
+  }
+
+  .btn-glass-hero {
+    background: hsl(0 0% 100% / 0.06);
+    border: 1px solid hsl(0 0% 100% / 0.12);
+    backdrop-filter: blur(8px);
+    color: hsl(0 0% 80%);
+  }
+
+  .strikethrough {
+    text-decoration: line-through;
+    text-decoration-color: hsl(0 0% 40%);
+  }
+}
