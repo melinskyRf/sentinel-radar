@@ -48,7 +48,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
       {/* Logo */}
       <motion.img
         src={logo}
-        alt="RadarDefense"
+        alt="SentinelRadar"
         className="w-16 h-16 mb-6 relative z-10"
         initial={{ opacity: 0, scale: 0.5 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -62,7 +62,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 0.2 }}
       >
-        RadarDefense
+        SentinelRadar
       </motion.span>
 
       {/* Progress bar */}
